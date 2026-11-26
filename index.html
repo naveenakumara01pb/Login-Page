@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="loginpage.css" />
+  </head>
+
+  <body>
+    <div id="login-container">
+      <h2>Login Page</h2>
+      <p>Welcome to the login page</p>
+      <div id="email-box">
+        <label for="email">Email</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@gmail.com"
+        />
+      </div>
+
+      <br />
+
+      <div id="password-box">
+        <label for="password">Password</label><br />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Password"
+        />
+      </div>
+
+      <br />
+
+      <button type="button" id="check">Login</button>
+
+      <br /><br />
+
+      <input
+        type="text"
+        id="display"
+        readonly
+        placeholder="Result will show here"
+      />
+    </div>
+
+    <script src="loginpage.js"></script>
+  </body>
+</html>
